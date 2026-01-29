@@ -57,21 +57,21 @@ jobs:
           echo "token=$TOKEN" >> "$GITHUB_OUTPUT"
 
       - name: Log into ${{ vars.REGISTRY }}
-        uses: docker/login-action@5e57cd118135c172c3672efd75eb46360885c0ef # 3.6.0
+        uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # 3.7.0
         with:
           registry: ${{ vars.REGISTRY }}
           username: 00000000-0000-0000-0000-000000000000
           password: ${{ steps.auth.outputs.token }}
 
       - name: Log into dhi.io
-        uses: docker/login-action@5e57cd118135c172c3672efd75eb46360885c0ef # 3.6.0
+        uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # 3.7.0
         with:
           registry: dhi.io
           username: ${{ github.repository_owner}}
           password: ${{ secrets.DOCKER_TOKEN }}
 
       - name: Log into hub.docker.io
-        uses: docker/login-action@5e57cd118135c172c3672efd75eb46360885c0ef # 3.6.0
+        uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # 3.7.0
         with:
           username: ${{ github.repository_owner}}
           password: ${{ secrets.DOCKER_TOKEN }}
