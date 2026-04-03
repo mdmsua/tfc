@@ -8,7 +8,7 @@ terraform {
   required_providers {
     tfe = {
       source  = "hashicorp/tfe"
-      version = "~> 0.72.0"
+      version = "~> 0.76.1"
     }
     azurerm = {
       source  = "hashicorp/azurerm"
